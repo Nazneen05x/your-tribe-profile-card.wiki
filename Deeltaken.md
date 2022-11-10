@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/112861261/189348385-c84628ea-eb64-447c-b71f-633fae5d72b3.png)
 
-Zoals ik heb aangeven hier boven. Heb ik nog niet zoveel ervaring met HTML en CSS, daarom heb ik gekozen voor een simple lay-out. Ik heb opgezocht en gevraagd, welke elementen (HTML) en selectors ik nodig heb. Deze heb ik in het kort verwerkt in mijn breakdownschets.
+Zoals ik heb aangeven bij mijn schetsen. Heb ik nog niet zoveel ervaring met HTML en CSS, daarom heb ik gekozen voor een simple lay-out. Ik heb opgezocht en gevraagd, welke elementen (HTML) en selectors ik nodig heb. Deze heb ik in het kort verwerkt in mijn breakdownschets.
 
 # Visuele hiërarchie design
 
